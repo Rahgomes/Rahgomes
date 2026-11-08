@@ -25,19 +25,37 @@ I build web and mobile products end to end with React, Next.js, React Native and
 
 ## Selected Work
 
-Most of my client and product code is private. The case studies tell the story.
+Most of this code is private. The case studies on my site tell the story behind each one.
+
+### Products
 
 - 💅 **[ManiVez](https://ramongomessilva.com.br/projects/manivez)** - booking app for solo nail techs: WhatsApp reminders, Pix deposits, works offline ([live](https://manivez.com.br))
+- ⚡ **[DevFlash](https://devflash.ramongomessilva.com.br)** - front-end interview prep: flashcards and hands-on coding challenges in the browser
 - 📇 **[Rah CRM](https://ramongomessilva.com.br/projects/rah-crm)** - the system I run my software business on, AI agents included
+- ⏱️ **CronôBR** - offline interval timer for Android and iOS (Tabata, HIIT, EMOM), built with Expo *(in development)*
+
+### AI & Automation
+
+- 💰 **Rah Budget** - personal finance app with an AI copilot: statement OCR, advisor chat, cash flow projection
+- 📚 **MBA RAG** - knowledge base over class transcripts, slides and images, with chat on top (pgvector)
+- 🗓️ **Rah Assistente** - personal assistant API + MCP server for reminders, calendar and e-mail triage
+
+### Client Work
+
 - ☀️ **[AYA Energia Portal](https://ramongomessilva.com.br/projects/aya-portal)** - operations portal for solar plants: issues, generation vs. target, payments, inventory
+- 🌞 **[AYA Energia Website](https://ramongomessilva.com.br/projects/aya-site)** - fast static company site with topic guides ([live](https://www.ayaenergia.com.br))
 - 🏗️ **[XConstrução](https://ramongomessilva.com.br/projects/xconstrucao)** - construction marketplace + contractor management SaaS with split payments
+- 🏭 **[RN Indústria](https://ramongomessilva.com.br/projects/rn-industria)** - industrial catalog website built to grow with the product line ([live](https://rnindustria.com.br))
+- ⚙️ **[MSimon](https://ramongomessilva.com.br/projects/msimon)** - equipment website with one page per machine ([live](https://www.msimon.com.br))
+
+### Research
+
 - ⚽ **[Youth Football Survey](https://ramongomessilva.com.br/projects/pesquisa-futebol-base)** - research tool for my MBA thesis, shaped like a football match
 
 ## Open Source & Experiments
 
 - 🤖 **[ai-agents-engineering-v2](https://github.com/Rahgomes/ai-agents-engineering-v2)** - hands-on AI agent engineering from my MBA (FIAP)
 - 🎬 **[videoinsight](https://github.com/Rahgomes/videoinsight)** - download and analyze videos with AI (Streamlit + Groq)
-- ⏱️ **[cronobr](https://github.com/Rahgomes/cronobr)** - offline interval timer for Android and iOS (Tabata, HIIT, EMOM), built with Expo
 - 🏛️ **[case-supernova](https://github.com/Rahgomes/case-supernova)** - architecture proposal for an IT demand portal: C4, data model, CI/CD, security
 - 🧪 **[fullstack-playground](https://github.com/Rahgomes/fullstack-playground)** - monorepo with Express, NestJS, Next.js, Vite and PostgreSQL
 - 🛠️ **[rah-automations-scripts](https://github.com/Rahgomes/rah-automations-scripts)** - server automation scripts, database backups included
