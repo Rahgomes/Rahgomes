@@ -17,12 +17,16 @@ I build web and mobile products end to end with React, Next.js, React Native and
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/-AI_Agents-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/perfil-hero-escuro-en.svg">
+  <img alt="Three panels: build web and mobile apps, add AI with LLMs, RAG and agents, ship on a self-hosted monitored stack." src="assets/perfil-hero-claro-en.svg" width="100%">
+</picture>
+
 ## Start Here
 
 - 🌐 **[Portfolio](https://ramongomessilva.com.br/projects)** - case studies with the why behind each decision
 - ✍️ **[Blog](https://ramongomessilva.com.br/blog)** - 51 practical articles on web, mobile, AI coding agents and SEO, in 4 languages
 - 📱 **[app-recipe](https://github.com/Rahgomes/app-recipe)** - open skill (MIT) that takes an app from idea to Google Play and the App Store in gated stages ([about](https://ramongomessilva.com.br/initiatives/app-recipe))
-- 🧰 **[rah-claude-skills](https://github.com/Rahgomes/rah-claude-skills)** - 96 plug-and-play skills for Claude.ai and Claude Code
 
 ## Selected Work
 
@@ -35,13 +39,7 @@ Most of this code is private. The case studies on my site tell the story behind 
 - 🎓 **[Tutoreli](https://ramongomessilva.com.br/projects/tutoreli)** - app for private teachers: schedule, lesson credits, charges and a portal for families *(in development)*
 - ⏱️ **[CronôBR](https://ramongomessilva.com.br/projects/cronobr)** - offline interval timer for Tabata, HIIT, EMOM and boxing, no login, clock-based timing
 - ⚡ **[DevFlash](https://ramongomessilva.com.br/projects/devflash)** - front-end interview prep: flashcards and hands-on coding challenges in the browser ([live](https://devflash.ramongomessilva.com.br))
-- 📇 **[Rah CRM](https://ramongomessilva.com.br/projects/rah-crm)** - the system I run my software business on, AI agents included
-
-### AI & Automation
-
-- 💰 **Rah Budget** - personal finance app with an AI copilot: statement OCR, advisor chat, cash flow projection
-- 📚 **MBA RAG** - knowledge base over class transcripts, slides and images, with chat on top (pgvector)
-- 🗓️ **Rah Assistente** - personal assistant API + MCP server for reminders, calendar and e-mail triage
+- 📇 **Rah CRM** - the system I run my software business on, AI agents included
 
 ### Client Work
 
@@ -55,6 +53,13 @@ Most of this code is private. The case studies on my site tell the story behind 
 
 - ⚽ **[Youth Football Survey](https://ramongomessilva.com.br/projects/pesquisa-futebol-base)** - research tool for my MBA thesis, shaped like a football match
 
+## How I Ship
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/perfil-ship-escuro-en.svg">
+  <img alt="Pipeline in five steps: git push, tests and build in CI, private registry, deploy, health check with an alert on the phone." src="assets/perfil-ship-claro-en.svg" width="100%">
+</picture>
+
 ## Open Source & Experiments
 
 - 🤖 **[ai-agents-engineering-v2](https://github.com/Rahgomes/ai-agents-engineering-v2)** - hands-on AI agent engineering from my MBA (FIAP)
@@ -62,5 +67,5 @@ Most of this code is private. The case studies on my site tell the story behind 
 - 🎬 **[videoinsight](https://github.com/Rahgomes/videoinsight)** - download and analyze videos with AI (Streamlit + Groq)
 - 🏛️ **[case-supernova](https://github.com/Rahgomes/case-supernova)** - architecture proposal for an IT demand portal: C4, data model, CI/CD, security
 - 🧪 **[fullstack-playground](https://github.com/Rahgomes/fullstack-playground)** - monorepo with Express, NestJS, Next.js, Vite and PostgreSQL
-- 🛠️ **[rah-automations-scripts](https://github.com/Rahgomes/rah-automations-scripts)** - server automation scripts, database backups included
+- 🛠️ **rah-automations-scripts** *(private)* - the scripts that keep my servers running: encrypted cross-server backups, CPU watchdog, registry cleanup
 - 🌱 **[estudos-2019-2023](https://github.com/Rahgomes/estudos-2019-2023)** - where it started: 47 study projects and courses, full history kept
