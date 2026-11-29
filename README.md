@@ -20,8 +20,9 @@ I build web and mobile products end to end with React, Next.js, React Native and
 ## Start Here
 
 - 🌐 **[Portfolio](https://ramongomessilva.com.br/projects)** - case studies with the why behind each decision
+- ✍️ **[Blog](https://ramongomessilva.com.br/blog)** - 51 practical articles on web, mobile, AI coding agents and SEO, in 4 languages
+- 📱 **[app-recipe](https://github.com/Rahgomes/app-recipe)** - open skill (MIT) that takes an app from idea to Google Play and the App Store in gated stages ([about](https://ramongomessilva.com.br/initiatives/app-recipe))
 - 🧰 **[rah-claude-skills](https://github.com/Rahgomes/rah-claude-skills)** - 96 plug-and-play skills for Claude.ai and Claude Code
-- 🚀 **[rah-pipeline-templates](https://github.com/Rahgomes/rah-pipeline-templates)** - reusable Azure DevOps CI/CD templates (Docker + Traefik + Coolify + Telegram)
 
 ## Selected Work
 
@@ -30,9 +31,11 @@ Most of this code is private. The case studies on my site tell the story behind 
 ### Products
 
 - 💅 **[ManiVez](https://ramongomessilva.com.br/projects/manivez)** - booking app for solo nail techs: WhatsApp reminders, Pix deposits, works offline ([live](https://manivez.com.br))
-- ⚡ **[DevFlash](https://devflash.ramongomessilva.com.br)** - front-end interview prep: flashcards and hands-on coding challenges in the browser
+- 📸 **[Relatizo](https://ramongomessilva.com.br/projects/relatizo)** - turns job photos into a PDF report, offline, plus a link where the customer reviews and signs
+- 🎓 **[Tutoreli](https://ramongomessilva.com.br/projects/tutoreli)** - app for private teachers: schedule, lesson credits, charges and a portal for families *(in development)*
+- ⏱️ **[CronôBR](https://ramongomessilva.com.br/projects/cronobr)** - offline interval timer for Tabata, HIIT, EMOM and boxing, no login, clock-based timing
+- ⚡ **[DevFlash](https://ramongomessilva.com.br/projects/devflash)** - front-end interview prep: flashcards and hands-on coding challenges in the browser ([live](https://devflash.ramongomessilva.com.br))
 - 📇 **[Rah CRM](https://ramongomessilva.com.br/projects/rah-crm)** - the system I run my software business on, AI agents included
-- ⏱️ **CronôBR** - offline interval timer for Android and iOS (Tabata, HIIT, EMOM), built with Expo *(in development)*
 
 ### AI & Automation
 
@@ -42,7 +45,7 @@ Most of this code is private. The case studies on my site tell the story behind 
 
 ### Client Work
 
-- ☀️ **[AYA Energia Portal](https://ramongomessilva.com.br/projects/aya-portal)** - operations portal for solar plants: issues, generation vs. target, payments, inventory
+- 🥊 **[CT Leão de Judá](https://ramongomessilva.com.br/projects/ct-leao-de-juda)** - Muay Thai gym site with 20 search guides, WhatsApp class booking and an admin panel ([live](https://ctleaodejudasp.com.br))
 - 🌞 **[AYA Energia Website](https://ramongomessilva.com.br/projects/aya-site)** - fast static company site with topic guides ([live](https://www.ayaenergia.com.br))
 - 🏗️ **[XConstrução](https://ramongomessilva.com.br/projects/xconstrucao)** - construction marketplace + contractor management SaaS with split payments
 - 🏭 **[RN Indústria](https://ramongomessilva.com.br/projects/rn-industria)** - industrial catalog website built to grow with the product line ([live](https://rnindustria.com.br))
@@ -55,7 +58,9 @@ Most of this code is private. The case studies on my site tell the story behind 
 ## Open Source & Experiments
 
 - 🤖 **[ai-agents-engineering-v2](https://github.com/Rahgomes/ai-agents-engineering-v2)** - hands-on AI agent engineering from my MBA (FIAP)
+- 🔗 **[linksuite](https://github.com/Rahgomes/linksuite)** - Chrome extension for LinkedIn: skills endorsement and an AI skills advisor (Groq)
 - 🎬 **[videoinsight](https://github.com/Rahgomes/videoinsight)** - download and analyze videos with AI (Streamlit + Groq)
 - 🏛️ **[case-supernova](https://github.com/Rahgomes/case-supernova)** - architecture proposal for an IT demand portal: C4, data model, CI/CD, security
 - 🧪 **[fullstack-playground](https://github.com/Rahgomes/fullstack-playground)** - monorepo with Express, NestJS, Next.js, Vite and PostgreSQL
 - 🛠️ **[rah-automations-scripts](https://github.com/Rahgomes/rah-automations-scripts)** - server automation scripts, database backups included
+- 🌱 **[estudos-2019-2023](https://github.com/Rahgomes/estudos-2019-2023)** - where it started: 47 study projects and courses, full history kept
